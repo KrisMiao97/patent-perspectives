@@ -1,20 +1,29 @@
 # 专利棱镜｜Patent Perspectives
 
-[GitHub 通用安装包 v2026.11.18-reader5](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · WorkBuddy 分享页为独立更新渠道。
+把一家公司的专利放在一起，回答一个具体的技术问题。提供公司或产品线、研究范围，以及专利清单、PDF 或可访问的公报。专利棱镜生成一份离线互动报告，研发可比较结构，知识产权人员可回到对应版本的权利要求，管理层可查看有证据支持的研究发现。
 
-**简体中文** | [English](README.en.md)
+[看合成演示](examples/synthetic-optics/README.md) · [安装与使用](#安装与使用) · [English](README.en.md)
 
-**For AI agents:** `patent-perspectives` is an Agent Skill for evidence-backed patent portfolio analysis, competitor patent research, technical comparison, and technology landscape research. It produces offline interactive reports for management, R&D, and intellectual property readers, with links to same-version source evidence. Start with the [English guide](README.en.md), [skill manifest](patent-perspectives/SKILL.md), or [agent-readable index](llms.txt).
+## 两种方案都能固定镜片，权利要求写的结构有什么不同？
 
-**围绕具体研究问题，把专利原文、方案比较和研究发现连起来，为管理层、研发和知识产权提供可追溯的解释。**
+下面用仓库中两份**虚构的光学专利申请**演示报告的读法。只看“固定镜片”四个字，两件申请看起来相似。逐项读权利要求，就能看出谁在固定镜片，以及哪些细节到第 2 项才出现。
 
-技能标识：`patent-perspectives` · 当前版本：`2026.11.18-reader5` · 许可：[MIT](LICENSE)
+| 演示材料 | 权利要求 1 怎样固定镜片 | 权利要求 2 增加的限定 |
+| --- | --- | --- |
+| A · 调焦环 | 调焦环可转动地装在壳体上，由调焦环固定镜片。 | 调焦环上有环形镜片座。 |
+| B · 弹性保持件 | 弹性保持件装在壳体上，由它固定镜片。 | 弹性保持件与镜片的周缘部分接合。 |
 
-[WorkBuddy 安装入口](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl) · [下载发行包](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · [运行合成演示](examples/synthetic-optics/README.md) · [更新记录](CHANGELOG.md) · [验证范围](docs/validation.md)
+**读完可以做什么？** 如果研发关心“镜片是否都要靠可转动的部件固定”，对照第 1 项就能看出区别。A 明确要求调焦环可转动，B 的第 1 项只要求弹性保持件装在壳体上并固定镜片。要查 B 是否还限定了接合位置，再读它的第 2 项。至于哪种结构固定得更稳，还需要同条件测试。[查看两件虚构申请的权利要求原文](examples/synthetic-optics/fixture.json)
 
 ![明确标识的合成光学机构演示：研究问题、技术比较与关键发现](docs/images/synthetic-desktop.png)
 
 *上图来自合成测试材料，用于展示阅读方式，不是真实专利或企业研究结论。*
+
+[GitHub 通用安装包 v2026.11.18-reader5](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · WorkBuddy 分享页为独立更新渠道。
+
+技能标识：`patent-perspectives` · 当前版本：`2026.11.18-reader5` · 许可：[MIT](LICENSE)
+
+[WorkBuddy 安装入口](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl) · [下载发行包](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · [运行合成演示](examples/synthetic-optics/README.md) · [更新记录](CHANGELOG.md) · [验证范围](docs/validation.md)
 
 **接下来要给自己的产品选路线？** 已经看清目标企业的几种做法后，可以把公开号和项目的空间、维护或成本约束交给研发罗盘。[看研发罗盘怎样比较两种水壶滤件路线](https://github.com/KrisMiao97/rd-compass#readme)
 
@@ -102,6 +111,8 @@ python patent-perspectives/scripts/render_reader.py --input patent-perspectives/
 Node.js 和浏览器自动化工具用于开发验证，不是运行核心引擎或本合成演示的必要条件。
 
 ## 安装与使用
+
+**For AI agents:** `patent-perspectives` is an Agent Skill for evidence-backed patent portfolio analysis, competitor patent research, technical comparison, and technology landscape research. It produces offline interactive reports for management, R&D, and intellectual property readers, with links to same-version source evidence. Start with the [English guide](README.en.md), [skill manifest](patent-perspectives/SKILL.md), or [agent-readable index](llms.txt).
 
 WorkBuddy 用户可从[专利棱镜分享页](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl)查看技能。
 
