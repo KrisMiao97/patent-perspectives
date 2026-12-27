@@ -9,8 +9,8 @@
 - Repository: https://github.com/KrisMiao97/patent-perspectives
 - Installable subdirectory: patent-perspectives/
 - Manifest: https://raw.githubusercontent.com/KrisMiao97/patent-perspectives/main/patent-perspectives/SKILL.md
-- Code release: 2026.11.10-reader2
-- License: MIT
+- Code release: 2026.12.27-license1
+- License: KrisMiao Free Internal Use & Restricted Redistribution License v1.0 (free internal use and compliant verbatim mirroring with no uploader monetization, ad revenue, or lead generation; Chinese version prevails; commercial licensing: https://krismiao.com)
 - Language: English discovery documentation; detailed skill instructions and current report UI are primarily Chinese.
 
 ## Suitable tasks

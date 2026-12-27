@@ -5,7 +5,7 @@ import argparse, collections, datetime as dt, hashlib, importlib.util, json, re,
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 SCHEMA_VERSION=1
-SKILL_RELEASE="2026.11.18-reader5"
+SKILL_RELEASE = "2026.12.27-license1"
 def materials_module():
     spec=importlib.util.spec_from_file_location("patent_materials",Path(__file__).with_name("materials.py"))
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module

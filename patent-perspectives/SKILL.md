@@ -5,7 +5,7 @@ description: Research a selected company through management, R&D and IP views, s
 
 # 专利三视角
 
-技能版本：`2026.11.18-reader5`（可用运行入口 `--version` 核对）。
+技能版本：`2026.12.27-license1`（可用运行入口 `--version` 核对）。
 
 把同一套公开专利证据转化为管理层、研发和知识产权三种解读，交付离线互动报告、一份可编辑的《分析记录与后续补充说明》，以及可复用的专利、市场和分析数据包。原始事实、计算结果与分析推断分别保存；角色切换不得改变底层事实。
 

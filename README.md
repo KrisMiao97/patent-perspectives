@@ -19,11 +19,21 @@
 
 *上图来自合成测试材料，用于展示阅读方式，不是真实专利或企业研究结论。*
 
-[GitHub 通用安装包 v2026.11.18-reader5](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · WorkBuddy 分享页为独立更新渠道。
+[GitHub 最新已发布安装包](https://github.com/KrisMiao97/patent-perspectives/releases/latest)。在 `v2026.12.27-license1` 发布前，该入口可能仍指向历史 MIT 版。WorkBuddy 分享页独立更新，请核对下载包的版本及随附许可。
 
-技能标识：`patent-perspectives` · 当前版本：`2026.11.18-reader5` · 许可：[MIT](LICENSE)
+技能标识：`patent-perspectives` · 当前版本：`2026.12.27-license1` · 许可：[《KrisMiao 自用免费与受限分发许可协议 v1.0》](LICENSE)
 
-[WorkBuddy 安装入口](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl) · [下载发行包](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · [运行合成演示](examples/synthetic-optics/README.md) · [更新记录](CHANGELOG.md) · [验证范围](docs/validation.md)
+[WorkBuddy 安装入口](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl) · [本版发行说明](docs/release-notes.md) · [运行合成演示](examples/synthetic-optics/README.md) · [更新记录](CHANGELOG.md) · [验证范围](docs/validation.md)
+
+## 许可与历史版本
+
+- **免费内部自用。** 个人或机构可在自己控制的环境中运行和内部修改。专业人员可收取独立专业服务费，但须逐案实质核验、独立判断并承担交付责任。客户只获得最终成果及查看和展示所必需的嵌入资源与查看权，不能获得可复用的技能包、脚本、模板或按需调用、批处理能力。
+- **可免费分享官方仓库链接或原样镜像。** 镜像只允许分发完整、未修改的官方副本，须保留完整许可、版权署名、第三方声明，并醒目标注官方仓库链接和版本。上传者不得商业变现、参与广告分成或借此引流。通用托管平台独立展示的广告按许可正文处理。
+- **以下用途须事先取得书面授权。** 出售、转售或收费分发，对外托管或提供 SaaS、API、Bot、人工代跑及公开在线演示，打包供给收费课程或付费社群，集成进对外分发的商业软件或贴牌，以及在正常上游 Fork 和 PR 协作范围之外公开分发修改版或衍生版。
+
+中英文条款如有差异，以中文为准。询价不构成授权，商业权利以签署的书面协议为准。[联系 KrisMiao 获取商业授权](https://krismiao.com) · [社区贡献说明](CONTRIBUTING.md)
+
+本协议自仓库首次采用条款的提交起适用，发行版自 `v2026.12.27-license1` 起向前生效。此前的历史发行版 [v2026.11.18-reader5](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) 与切换前最后一次 MIT 提交 `5b44d2a659f1ad0b10099c2c5aaf919997267669` 随附的 [MIT 许可](https://github.com/KrisMiao97/patent-perspectives/blob/5b44d2a659f1ad0b10099c2c5aaf919997267669/LICENSE) 继续适用于对应历史副本。遵守原 MIT 条件，仍可依法使用、分发或转售这些旧副本。本次变更不追溯撤销历史授权。
 
 **接下来要给自己的产品选路线？** 已经看清目标企业的几种做法后，可以把公开号和项目的空间、维护或成本约束交给研发罗盘。[看研发罗盘怎样比较两种水壶滤件路线](https://github.com/KrisMiao97/rd-compass#readme)
 
@@ -116,7 +126,7 @@ Node.js 和浏览器自动化工具用于开发验证，不是运行核心引擎
 
 WorkBuddy 用户可从[专利棱镜分享页](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl)查看技能。
 
-下载 [Release](https://github.com/KrisMiao97/patent-perspectives/releases) 中的技能 ZIP，解压后将直接包含 `SKILL.md` 的 `patent-perspectives` 文件夹放入宿主的技能目录。Codex 当前支持项目内 `.agents/skills/patent-perspectives/`，以及用户级 `~/.agents/skills/patent-perspectives/`；其他宿主按其技能安装方式处理。更新未出现时重新加载宿主。[官方技能说明](https://learn.chatgpt.com/docs/build-skills)。
+从 [GitHub 发行页](https://github.com/KrisMiao97/patent-perspectives/releases) 选择版本并下载技能 ZIP，解压后将直接包含 `SKILL.md` 的 `patent-perspectives` 文件夹放入宿主的技能目录。Codex 当前支持项目内 `.agents/skills/patent-perspectives/`，以及用户级 `~/.agents/skills/patent-perspectives/`；其他宿主按其技能安装方式处理。更新未出现时重新加载宿主。[官方技能说明](https://learn.chatgpt.com/docs/build-skills)。
 
 在支持显式调用的界面中输入：
 
@@ -149,7 +159,7 @@ python patent-perspectives/scripts/patent_perspectives.py --help
 ```text
 .
 ├── README.md / LICENSE / CHANGELOG.md
-├── patent-perspectives/        可安装技能，含自己的使用说明及MIT许可
+├── patent-perspectives/        可安装技能，含使用说明和随包许可
 │   ├── SKILL.md / ORIGINALITY.md
 │   ├── agents/ references/ scripts/ assets/ tests/
 ├── examples/synthetic-optics/  无账号、标准库合成演示
@@ -157,5 +167,5 @@ python patent-perspectives/scripts/patent_perspectives.py --help
 └── .github/workflows/          自动检查及主分支发行
 ```
 
-运行数据库、真实企业资料、凭证、缓存与研究成果不属于公开源码。[原创及第三方来源边界](patent-perspectives/ORIGINALITY.md)与[MIT许可](LICENSE)分别保留。
+运行数据库、真实企业资料、凭证、缓存与研究成果不属于公开源码。仓库内容适用[《KrisMiao 自用免费与受限分发许可协议 v1.0》](LICENSE)，第三方资料按各自权利和许可处理。[原创及第三方来源边界](patent-perspectives/ORIGINALITY.md)
 

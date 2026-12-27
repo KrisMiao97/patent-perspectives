@@ -14,4 +14,6 @@ python patent-perspectives/scripts/check_package.py
 python examples/synthetic-optics/generate_demo.py --output work/contribution-demo
 ```
 
-页面改动还需在浏览器检查角色切换、原文入口、键盘、窄屏和移动目录。贡献受仓库[MIT许可](LICENSE)约束；请保留第三方材料自身的来源与许可。
+页面改动还需在浏览器检查角色切换、原文入口、键盘、窄屏和移动目录。请保留第三方材料的原始来源与许可。
+
+依照[《KrisMiao 自用免费与受限分发许可协议 v1.0》](LICENSE)，自愿提交 Pull Request、补丁或明确用于合并入库的代码时，您声明并保证有权提交，保留贡献内容的版权，并授予 KrisMiao 永久、全球、非独占、免费且不可撤销的许可，可在本协议和独立商业授权下使用、复制、修改、分发和再许可该贡献。普通 Issue 提问、缺陷反馈或未明确用于合并入库的附件不自动适用此条款。

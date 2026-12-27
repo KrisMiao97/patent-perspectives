@@ -1,6 +1,6 @@
 # Patent Perspectives — Evidence-Backed Patent Research Agent Skill
 
-[GitHub skill package v2026.11.18-reader5](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · The WorkBuddy share uses a separate release channel.
+[Latest published GitHub package](https://github.com/KrisMiao97/patent-perspectives/releases/latest). Until `v2026.12.27-license1` is published, this link may still point to a historical MIT release. The WorkBuddy share updates independently. Check the version and license included with your download.
 
 [简体中文](README.md) | **English**
 
@@ -8,7 +8,7 @@
 
 It turns a shared set of patent evidence into management, R&D, and intellectual property perspectives. The skill combines whole-patent reading tasks, independent review records, structured comparisons, and offline interactive reports with traceable original-text citations.
 
-[WorkBuddy listing](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl) · [Skill manifest](patent-perspectives/SKILL.md) · [Agent-readable index](llms.txt) · [Download releases](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) · [Synthetic demo](examples/synthetic-optics/README.md) · [MIT license](LICENSE)
+[WorkBuddy listing](https://www.workbuddy.cn/share/asset?shareCode=H3NgbxWTL4DGq15pDi4rLD&sig=HMjbVzNbQufg2Bnl) · [Skill manifest](patent-perspectives/SKILL.md) · [Agent-readable index](llms.txt) · [Current release notes](docs/release-notes.md) · [Synthetic demo](examples/synthetic-optics/README.md) · [KrisMiao Free Internal Use & Restricted Redistribution License v1.0](LICENSE)
 
 ## Quick identification for agents and skill catalogs
 
@@ -18,15 +18,25 @@ It turns a shared set of patent evidence into management, R&D, and intellectual 
 | Repository | `KrisMiao97/patent-perspectives` |
 | Installable skill directory | `patent-perspectives/` |
 | Entry point | [`patent-perspectives/SKILL.md`](patent-perspectives/SKILL.md) |
-| Current code release | `2026.11.18-reader5` |
+| Current code release | `2026.12.27-license1` |
 | Skill format | `SKILL.md` with `name` and `description` front matter, instructions, references, scripts, and assets |
 | Analysis runtime | An AI host with file, script, and authorized data-tool access; Python 3.10+ for the core engine |
 | Data connection | Authorized patent data tools, uploaded documents, or accessible links |
 | Core Python dependencies | Standard library |
-| License | MIT |
+| License | [KrisMiao Free Internal Use & Restricted Redistribution License v1.0](LICENSE) |
 | Documentation language | English overview and agent index; detailed research instructions and current report interface are primarily Chinese |
 
 Read the skill manifest before carrying out a real research task. This README and `llms.txt` describe capabilities and entry points; they do not replace the evidence and review requirements in the skill.
+
+## License and historical versions
+
+- **Free internal use.** Individuals and organizations may run and modify the skill internally in environments they control. Professionals may charge a separate professional-service fee if they substantively verify each case, exercise independent judgment, and take responsibility for delivery. Clients receive only the final work product and the embedded resources and viewing rights strictly needed to view and display it. They may not receive reusable skill packages, scripts, or templates, or gain on-demand invocation or batch processing access.
+- **Free sharing of the official repository link or verbatim mirrors.** Mirrors may share only complete, unmodified official copies. Keep the full license, copyright notice, and third-party notices, and prominently identify the official repository link and version. Uploaders may not monetize the copies, share in advertising revenue, or use them to generate leads. Independently displayed ads on general hosting platforms are governed by the license text.
+- **Prior written authorization is required** for sales, resale, paid redistribution, third-party hosting, SaaS, APIs, bots, human-intermediated on-demand runs, public online demos, bundling with paid courses or communities, integration into commercially distributed software, white-labeling, and public distribution of modified or derivative versions outside normal upstream forks and pull requests.
+
+The Chinese text prevails if the two language versions differ. An inquiry does not grant authorization. Commercial rights take effect upon execution of a separate written agreement. [Contact KrisMiao for commercial licensing](https://krismiao.com) · [Contributing guide](CONTRIBUTING.md)
+
+The new license applies from the first repository commit that adopts its terms and to releases starting with `v2026.12.27-license1`. The [MIT license](https://github.com/KrisMiao97/patent-perspectives/blob/5b44d2a659f1ad0b10099c2c5aaf919997267669/LICENSE) accompanying the historical [v2026.11.18-reader5 release](https://github.com/KrisMiao97/patent-perspectives/releases/tag/v2026.11.18-reader5) and the last MIT commit before the switch, `5b44d2a659f1ad0b10099c2c5aaf919997267669`, remains valid for the respective historical copies. Those copies may still be used, distributed, or resold in compliance with the original MIT terms. This change does not revoke prior grants.
 
 ## When to use this skill
 
@@ -74,7 +84,7 @@ The screenshot uses explicitly fictional optical mechanisms. It demonstrates the
 
 ## Install and start
 
-Download a [release](https://github.com/KrisMiao97/patent-perspectives/releases) and install the directory that directly contains `SKILL.md` according to your AI host's skill-loading rules. For a GitHub-based installer, provide this repository and the subdirectory `patent-perspectives/`. Cloning the repository alone does not necessarily install the skill into your host.
+Choose a version on the [GitHub releases page](https://github.com/KrisMiao97/patent-perspectives/releases), download the skill ZIP, and install the directory that directly contains `SKILL.md` according to your AI host's skill-loading rules. For a GitHub-based installer, provide this repository and the subdirectory `patent-perspectives/`. Cloning the repository alone does not necessarily install the skill into your host.
 
 Codex local skill locations include a project's `.agents/skills/patent-perspectives/` and the user-level `~/.agents/skills/patent-perspectives/`. See the linked [official installation guidance](https://learn.chatgpt.com/docs/build-skills) for host details. Other hosts should follow their own installation rules.
 
